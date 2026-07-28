@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu blog tech</title>
+  <style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #183C63;
+  color: #FFFFFF;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 0 16px 0;
+  overflow: hidden;
+}
+
+header .capa {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+header h1 {
+  margin: 16px 0 4px 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0;
+  padding: 0 16px;
+  opacity: 0.9;
+}
+
+main {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.post {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.post-icone {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #183C63;
+}
+
+.autor {
+  font-style: italic;
+  color: #666;
+  margin-top: -8px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAADcCAIAAAAHqlLAAAAE/0lEQVR4nO3dsW1UWxSG0TnWLoIOLHoggQaIqIA6HBnagogCCN0NgROwCT95pD1rJQ85mpN9+u9995x3H75eAADo3F37BwAAbCOwAABiAgsAICawAABiAgsAIDaXy7n2bwAAWMWCBQAQGwMWAEDLggUAEBNYAACxOZ4RAgCkLFgAADGBBQAQE1gAADGfaQAAiFmwAABirsoBAIhZsAAAYgILACAmsAAAYgILACA253jJHQCgZMECAIgJLACAmMACAIgJLACAmMACAIi5KgcAIGbBAgCIjQELAKBlwQIAiAksAIDYHM8IAQBSFiwAgJjAAgCICSwAgJjPNAAAxCxYAAAxV+UAAMQsWAAAMYEFABATWAAAMYEFABCbc7zkDgBQsmABAMQEFgBATGABAMQEFgBATGABAMRclQMAELNgAQDExoAFANCyYAEAxAQWAEBsjmeEAAApCxYAQExgAQDEBBYAQMxnGgAAYhYsAICYq3IAAGIWLACAmMACAIgJLACAmMACAIjNOV5yBwAoWbAAAGICCwAgJrAAAGICCwAgJrAAAGKuygEAiFmwAABiY8ACAGhZsAAAYgILACA2xzNCAICUBQsAICawAABiAgsAIOYzDQAAMQsWAEDMVTkAADELFgBATGABAMQEFgBATGABAMTmHC+5AwCULFgAADGBBQAQE1gAADGBBQAQE1gAADFX5QAAxCxYAACxMWABALQsWAAAMYEFABCb4xkhAEDKggUAEBNYAAAxgQUAEPOZBgCAmAULACDmqhwAgJgFCwAgJrAAAGICCwAgJrAAAGJzjpfcAQBKFiwAgJjAAgCICSwAgJjAAgCICSwAgJircgAAYhYsAIDYGLAAAFoWLACAmMACAIjN8YwQACBlwQIAiAksAICYwAIAiPlMAwBAzIIFABBzVQ4AQMyCBQAQE1gAADGBBQAQE1gAALE5x0vuAAAlCxYAQExgAQDEBBYAQExgAQDEBBYAQMxVOQAAMQsWAEBsDFgAAC0LFgBATGABAMTmeEYIAJCyYAEAxAQWAEBMYAEAxHymAQAgZsECAIi5KgcAIGbBAgCICSwAgJjAAgCICSwAgNic4yV3AICSBQsAICawAABiAgsAICawAABiAgsAIOaqHACAmAULACA2BiwAgJYFCwAgJrAAAGJzPCMEAEhZsAAAYgILACAmsAAAYj7TAAAQs2ABAMRclQMAELNgAQDEBBYAQExgAQDEBBYAQGzO8ZI7AEDJggUAEBNYAAAxgQUAEJvn/9w/fHr+x9Pjj+v9mLfjvLs5727Ou5vz7nY75727/HXaF//eynl3c97dnHc3593tps57Pv/+9fqvT48/3/6nvI37h4+v/+i8azjvxXkXcd6L8y5ya+f1DhYAQGz+/+db+zaW8+7mvLs5727Ou9ve8949fXu5zr3+yybO67ybOK/zbuK8zrvJ3eXfE+4+7TPn3c15d3Pe3Zx3t5s673n/5fu1fwMAwCpecgcAiAksAICYwAIAiM3i/0MSAOAqLFgAALHZ/JEvAIBrsGABAMQEFgBATGABAMQEFgBAbM7xkjsAQMmCBQAQE1gAADGBBQAQE1gAADGBBQAQc1UOAEDMggUAEBsDFgBAy4IFABATWAAAsTmeEQIApCxYAAAxgQUAEBNYAAAxn2kAAIhZsAAAYq7KAQCIWbAAAGICCwAgJrAAAGICCwAg9gcdwqeZuvvvPwAAAABJRU5ErkJggg==" alt="Capa do blog em tons de azul com um circuito decorativo" class="capa">
+    <h1>Meu blog tech</h1>
+    <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+  </header>
+
+  <main>
+    <article class="post">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAACnElEQVR4nO2az0sUYRjHH3+wu1hGZlgaFi3YkmjiEtJBBT3oenQ9dBAjNNrTIPgLs5v4s7yYBw+WehEEIQUPKmioXUShg0UgHgSJpH9hf7gdBpZB0Z2Z93nfGd73+Zxmdof3eT58Z2Zn3n0z7ld3gEpkOt2AaEhYdkhYdkhYdkhYdkhYdkhYdpQTzhZZ7Oz756u+Kqx5I6aHDN7vw9dIXgVXeY7CNlSNcNLmIsyoagRdG1kYUdUIojbmXZqTLe7IaML8bHHHxxHmbYtYBUFYjC1WLVZhkbYoFZmExduy17Uv7JQtY3XlXh5sCjsbL0sPlLAJ3BCvjo1OKOF0uCdeHav9KJcwlymetd0fM0tbALB/eFz1rAQA2lvqtaEvlU8f6wc0VldEXjYsrO7OL2/fzPHdyPF+6GkrKrgDAIGQdrQ+lRrqwi47XISbaoNNtUEACIS0r1O9+ofdY/OpbQDYOfi9vLm/Ot3v83q+7f3sHJ5dmuzh0cwFrJ3SiBfw9OLGu7dhn9cDAPUvyh89KIjFE/aGstSV0FlLI0cnf8ufPEztTvS9ElNXnHA0nghrH/XtgUj4PHGe9jB9F7cNccKe7CzjNewvvvfr+DRY6geAZDLZOTL36X375cMCIQ23Dcd+ll43143PrERjcQBY2TqIxmJi6jpzSj8v8w9EWk7+/GvoGMy/nXs379ZoV6uYNqxN07rtMSuF+Xlc5Z60SPhahP3HZwlLXVHCskPC6XDbZWy1H0rYBO4J2UYnlLA53BCyvR4oYdM4G7Lt6kwJO+XMUpf1lBbvzFgR4RoW6cxeC+emJcYZpQraXZq3M9b4mD9L/JwRR6a1lngotJrWiELrpS+jxIp4t0EvD7JDwrJDwrJDwrJDwrJDwrKjnPB/OsXTN9BUqmkAAAAASUVORK5CYII=" alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco." class="post-icone">
+
+      <h2>Meu primeiro post</h2>
+      <p class="autor">Por: Estudante Alura</p>
+      <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Meu blog tech</p>
+  </footer>
+</body>
+</html>
